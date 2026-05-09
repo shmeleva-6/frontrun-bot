@@ -1,3 +1,3 @@
 # frontrun-bot
 
-Frontrun Bot 
+Frontrun Bot is an open-source project 
