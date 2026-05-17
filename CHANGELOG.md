@@ -2,4 +2,4 @@
 
 ## v1.0.0
 
-- Initial release of 
+- Initial release of `frontrun-bot` with local configuration and 
