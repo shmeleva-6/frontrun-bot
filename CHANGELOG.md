@@ -4,4 +4,4 @@
 
 - Initial release of `frontrun-bot` with local configuration and structured output.
 - Added offline-safe CLI workflow and JSON report generation.
-- Published Windows, macOS and Linux 
+- Published Windows, macOS and Linux archives with SHA-256 checksums.
