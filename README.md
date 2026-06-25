@@ -2,3 +2,4 @@
 
 Frontrun Bot is an open-source project for frontrun bot. It provides CLI tooling, API integration
 and offline-safe execution. The executable runs locally, reads options from configuration files and
+returns structured output for 
