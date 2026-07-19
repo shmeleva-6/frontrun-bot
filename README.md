@@ -6,4 +6,4 @@ returns structured output for scripts and terminal review.
 
 ## Download
 
-| Platform 
+| Platform | Archive | Link |
