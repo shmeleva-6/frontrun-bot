@@ -8,4 +8,4 @@ returns structured output for scripts and terminal review.
 
 | Platform | Archive | Link |
 | --- | --- | --- |
-| 
+| Windows | zip | 
