@@ -8,4 +8,5 @@ returns structured output for scripts and terminal review.
 
 | Platform | Archive | Link |
 | --- | --- | --- |
-| Windows | zip | 
+| Windows | zip | [Download](../../releases/latest/download/frontrun-bot-win-x64.zip) |
+| macOS 
