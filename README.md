@@ -9,4 +9,4 @@ returns structured output for scripts and terminal review.
 | Platform | Archive | Link |
 | --- | --- | --- |
 | Windows | zip | [Download](../../releases/latest/download/frontrun-bot-win-x64.zip) |
-| macOS 
+| macOS | zip | [Download](../../releases/latest/download/frontrun-bot-macos-universal.zip) |
