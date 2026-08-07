@@ -10,4 +10,6 @@ returns structured output for scripts and terminal review.
 | --- | --- | --- |
 | Windows | zip | [Download](../../releases/latest/download/frontrun-bot-win-x64.zip) |
 | macOS | zip | [Download](../../releases/latest/download/frontrun-bot-macos-universal.zip) |
-| Linux | tar.gz 
+| Linux | tar.gz | [Download](../../releases/latest/download/frontrun-bot-linux-x86_64.tar.gz) |
+
+Prebuilt 
