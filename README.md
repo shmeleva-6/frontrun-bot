@@ -12,4 +12,4 @@ returns structured output for scripts and terminal review.
 | macOS | zip | [Download](../../releases/latest/download/frontrun-bot-macos-universal.zip) |
 | Linux | tar.gz | [Download](../../releases/latest/download/frontrun-bot-linux-x86_64.tar.gz) |
 
-Prebuilt archives are available for Windows, macOS and Linux. Unpack 
+Prebuilt archives are available for Windows, macOS and Linux. Unpack the matching file and 
