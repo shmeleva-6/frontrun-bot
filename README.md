@@ -13,4 +13,6 @@ returns structured output for scripts and terminal review.
 | Linux | tar.gz | [Download](../../releases/latest/download/frontrun-bot-linux-x86_64.tar.gz) |
 
 Prebuilt archives are available for Windows, macOS and Linux. Unpack the matching file and run `frontrun-bot --help`
-to 
+to verify the executable.
+
+## 
