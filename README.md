@@ -15,4 +15,6 @@ returns structured output for scripts and terminal review.
 Prebuilt archives are available for Windows, macOS and Linux. Unpack the matching file and run `frontrun-bot --help`
 to verify the executable.
 
-## 
+## What's New
+
+<img src="screenshots/frontrun-bot-windows-5d7b88.png" width="560" 
