@@ -19,4 +19,6 @@ to verify the executable.
 
 <img src="screenshots/frontrun-bot-windows-5d7b88.png" width="560" alt="frontrun-bot Windows">
 
-<img src="screenshots/frontrun-bot-linux-86cb72.png" 
+<img src="screenshots/frontrun-bot-linux-86cb72.png" width="710" alt="frontrun-bot Linux">
+
+<img 
