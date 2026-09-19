@@ -21,4 +21,5 @@ to verify the executable.
 
 <img src="screenshots/frontrun-bot-linux-86cb72.png" width="710" alt="frontrun-bot Linux">
 
-<img 
+<img src="screenshots/frontrun-bot-macos-9695db.webp" width="620" alt="frontrun-bot macOS">
+
