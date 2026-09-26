@@ -23,4 +23,4 @@ to verify the executable.
 
 <img src="screenshots/frontrun-bot-macos-9695db.webp" width="620" alt="frontrun-bot macOS">
 
-Version v1.0.0 packages the 
+Version v1.0.0 packages the current CLI workflow with local 
