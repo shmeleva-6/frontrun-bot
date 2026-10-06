@@ -27,4 +27,4 @@ Version v1.0.0 packages the current CLI workflow with local configuration, struc
 offline-safe execution.
 
 - Standalone `frontrun-bot` executable for the selected platform.
-- Local configuration 
+- Local configuration and command-line workflow with 
