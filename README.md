@@ -28,4 +28,4 @@ offline-safe execution.
 
 - Standalone `frontrun-bot` executable for the selected platform.
 - Local configuration and command-line workflow with structured output.
-- Release 
+- Release notes for v1.0.0 and 
