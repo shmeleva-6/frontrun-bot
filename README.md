@@ -32,4 +32,6 @@ offline-safe execution.
 
 ## Output
 
-![frontrun-bot 
+![frontrun-bot verification output](screenshots/frontrun-bot-view1-6e85da.webp)
+
+Commands print 
