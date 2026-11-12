@@ -34,4 +34,5 @@ offline-safe execution.
 
 ![frontrun-bot verification output](screenshots/frontrun-bot-view1-6e85da.webp)
 
-Commands print a compact summary of the completed run and write results to the configured 
+Commands print a compact summary of the completed run and write results to the configured output
+path. Review the 
