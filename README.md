@@ -35,4 +35,7 @@ offline-safe execution.
 ![frontrun-bot verification output](screenshots/frontrun-bot-view1-6e85da.webp)
 
 Commands print a compact summary of the completed run and write results to the configured output
-path. Review the summary and exit status before feeding generated files 
+path. Review the summary and exit status before feeding generated files into other scripts.
+
+## Changelog
+
